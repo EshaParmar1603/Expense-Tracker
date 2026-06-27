@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-header">
+
+    <div class="header-top">
+
+        <div class="user">
+            <h2>hey cutiee <i class="fa-solid fa-angle-down"></i></h2>
+        </div>
+
+        <div class="header-icons">
+
+            <i class="fa-solid fa-bars"></i>
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+        </div>
+
+    </div>
+
+    <div class="balance">
+
+        <i class="fa-solid fa-wallet"></i>
+
+        <span>Balance: ₹ 2,756</span>
+
+    </div>
+
+</header>
+
+<section class="transactions">
+
+    <!-- <!-- Transaction Group -->
+    <div class="date-group">
+
+        <div class="date-header">
+            <div class="date-left">
+                <h1>24</h1>
+
+                <div>
+                    <h3>Wednesday</h3>
+                    <p>Jun 2026</p>
+                </div>
+            </div>
+
+            <h2>-₹140</h2>
+        </div>
+
+        <div class="transaction-card">
+
+            <div class="left">
+
+                <div class="icon travel">
+                    <i class="fa-solid fa-bus"></i>
+                </div>
+
+                <div class="details">
+                    <h3>Travel</h3>
+                    <p>Cash</p>
+                </div>
+
+            </div>
+
+            <div class="right">
+
+                <h3>-₹140</h3>
+
+                <p>3:45 pm</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Second Transaction -->
+
+    <div class="date-group">
+
+        <div class="date-header">
+
+            <div class="date-left">
+
+                <h1>20</h1>
+
+                <div>
+
+                    <h3>Saturday</h3>
+
+                    <p>Jun 2026</p>
+
+                </div>
+
+            </div>
+
+            <h2>-₹300</h2>
+
+        </div>
+
+        <div class="transaction-card">
+
+            <div class="left">
+
+                <div class="icon shopping">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </div>
+
+                <div class="details">
+
+                    <h3>Kanhaa Shopping</h3>
+
+                    <p>Cash</p>
+
+                </div>
+
+            </div>
+
+            <div class="right">
+
+                <h3>-₹300</h3>
+
+                <p>8:47 pm</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Third Transaction -->
+
+    <div class="date-group">
+
+        <div class="date-header">
+
+            <div class="date-left">
+
+                <h1>19</h1>
+
+                <div>
+
+                    <h3>Friday</h3>
+
+                    <p>Jun 2026</p>
+
+                </div>
+
+            </div>
+
+            <h2>-₹49</h2>
+
+        </div>
+
+        <div class="transaction-card">
+
+            <div class="left">
+
+                <div class="icon food">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <div class="details">
+
+                    <h3>Waffle</h3>
+
+                    <p>Cash</p>
+
+                </div>
+
+            </div>
+
+            <div class="right">
+
+                <h3>-₹49</h3>
+
+                <p>11:51 pm</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Floating Button -->
+
+<div class="fab">
+    <i class="fa-solid fa-plus"></i>
+</div>
+
+<!-- Bottom Navigation -->
+
+<nav class="bottom-nav">
+
+    <a href="#" class="nav-item active">
+        <i class="fa-solid fa-right-left"></i>
+        <span>Transaction</span>
+    </a>
+
+    <a href="#" class="nav-item">
+        <i class="fa-regular fa-calendar"></i>
+        <span>Calendar</span>
+    </a>
+
+    <a href="#" class="nav-item">
+        <i class="fa-solid fa-chart-pie"></i>
+        <span>Statistic</span>
+    </a>
+
+    <a href="#" class="nav-item">
+        <i class="fa-solid fa-wallet"></i>
+        <span>Wallet</span>
+    </a>
+
+</nav>
+
+<div class="fab" id="addExpense">
+    <i class="fa-solid fa-plus"></i>
+</div>
+<div class="field">
+
+    <label>Category</label>
+
+    <div class="select-box" id="categoryField">
+
+        <span id="selectedCategory">
+            Select Category
+        </span>
+
+        <i class="fa-solid fa-chevron-right"></i>
+
+    </div>
+
+</div>
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+
+    <h1>Expense Tracker</h1>
+
+    <div class="form-group">
+        <label>Description</label>
+        <input type="text" class="desc" placeholder="Enter Description">
+    </div>
+
+    <div class="form-group">
+        <label>Amount</label>
+        <input type="number" class="amount" placeholder="Enter Amount">
+    </div>
+
+    <div class="form-group">
+        <label>Category</label>
+        <select class="category">
+            <option value="">Select Category</option>
+            <option> Food</option>
+            <option> Clothes</option>
+            <option> Shopping</option>
+            <option> Travel</option>
+            <option> Bills</option>
+            <option> Health</option>
+            <option> Entertainment</option>
+            <option> Others</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Type</label>
+        <select class="type">
+            <option>Expense</option>
+            <option>Income</option>
+        </select>
+    </div>
+
+    <button class="addBtn">+ Add Transaction</button>
+
+    <h2>Transactions</h2>
+
+    <div class="transactionList"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+    
+</body>
